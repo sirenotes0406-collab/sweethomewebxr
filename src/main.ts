@@ -485,13 +485,11 @@ const center = box.getCenter(new THREE.Vector3());
 house.position.sub(center); // mueve el modelo al (0,0,0)
 
 // Ajustar escala inicial
-house.scale.set(0.001, 0.001, 0.001);
+house.scale.set(1, 1, 1);
 
 // Colocar la cámara fuera mirando al centro
-camera.position.set(2, 1.6, 2);
+camera.position.set(10, 5, 10);
 camera.lookAt(0, 0, 0);
-
-
 
   renderer.setAnimationLoop(render);
   onWindowResize();
